@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Czy warto kupić półkotapczan z sofą? Odpowiedź, której szukałeś</title>
+  <meta name="description" content="Dla kogo półkotapczan z sofą jest strzałem w dziesiątkę, a dla kogo nie? Uczciwa odpowiedź + lista UTP i cech, na które warto zwrócić uwagę przed zakupem.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f8f6f2;
+      --white: #ffffff;
+      --ink: #1a1916;
+      --gray: #5a5650;
+      --muted: #9a9490;
+      --sage: #6b7c5e;
+      --sage-light: #e8ede4;
+      --gold: #b8943a;
+      --gold-light: #f0e8d0;
+      --border: #e2ddd6;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      line-height: 1.75;
+      font-size: 17px;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: 0.04em;
+    }
+
+    header nav { display: flex; gap: 32px; }
+
+    header nav a {
+      font-size: 13px;
+      font-weight: 400;
+      color: var(--gray);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      transition: color 0.2s;
+      border-bottom: 1px solid transparent;
+      padding-bottom: 2px;
+    }
+
+    header nav a:hover { color: var(--sage); border-bottom-color: var(--sage); }
+
+    /* HERO - different layout, answer-first */
+    .hero {
+      background: var(--white);
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 72px 64px 0;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--sage);
+      background: var(--sage-light);
+      padding: 4px 12px;
+    }
+
+    .tag-line {
+      height: 1px;
+      flex: 1;
+      background: var(--border);
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(34px, 5vw, 58px);
+      font-weight: 600;
+      line-height: 1.12;
+      margin-bottom: 32px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--sage);
+    }
+
+    /* BIG ANSWER BOX */
+    .answer-box {
+      background: var(--ink);
+      color: var(--white);
+      padding: 36px 44px;
+      margin-bottom: 64px;
+      position: relative;
+    }
+
+    .answer-box::before {
+      content: '"';
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 120px;
+      color: rgba(255,255,255,0.06);
+      position: absolute;
+      top: -20px;
+      left: 24px;
+      line-height: 1;
+    }
+
+    .answer-label {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    .answer-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.4;
+      font-style: italic;
+    }
+
+    /* MAIN CONTENT */
+    .content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 64px 80px;
+      background: var(--white);
+    }
+
+    .section {
+      margin-bottom: 56px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    .section:first-child { border-top: none; }
+
+    .section h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 24px;
+      color: var(--ink);
+    }
+
+    .section p {
+      color: var(--gray);
+      margin-bottom: 16px;
+    }
+
+    .section strong { color: var(--ink); font-weight: 500; }
+
+    /* TARGET GROUP CARDS */
+    .target-list { margin: 28px 0; }
+
+    .target-item {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .target-item:last-child { border-bottom: none; }
+
+    .target-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--sage-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .target-item h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+
+    .target-item p {
+      font-size: 15px;
+      color: var(--gray);
+      margin: 0;
+    }
+
+    /* NOT IDEAL BOX */
+    .caution-box {
+      background: #faf5eb;
+      border: 1px solid #e8dfc0;
+      border-left: 4px solid var(--gold);
+      padding: 24px 28px;
+      margin: 24px 0;
+    }
+
+    .caution-box p { color: var(--gray); font-size: 16px; margin-bottom: 10px; }
+    .caution-box p:last-child { margin: 0; }
+
+    /* UTP FEATURES */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 28px 0;
+    }
+
+    .feature {
+      background: var(--bg);
+      padding: 20px 22px;
+      border: 1px solid var(--border);
+    }
+
+    .feature-name {
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--sage);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .feature-name::before {
+      content: '';
+      display: block;
+      width: 6px;
+      height: 6px;
+      background: var(--sage);
+      border-radius: 50%;
+    }
+
+    .feature p {
+      font-size: 14px;
+      color: var(--gray);
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    /* DELIVERY */
+    .delivery-strip {
+      background: var(--sage-light);
+      border: 1px solid #c8d6c0;
+      padding: 28px 32px;
+      display: flex;
+      gap: 32px;
+      margin: 28px 0;
+      align-items: center;
+    }
+
+    .delivery-icon { font-size: 36px; }
+
+    .delivery-text h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+
+    .delivery-text p {
+      font-size: 15px;
+      color: var(--gray);
+      margin: 0;
+    }
+
+    /* FINAL ANSWER */
+    .final {
+      background: var(--bg);
+      padding: 44px 48px;
+      margin-top: 48px;
+      border: 1px solid var(--border);
+    }
+
+    .final h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .final p { color: var(--gray); margin-bottom: 12px; }
+
+    /* CTA */
+    .cta { margin-top: 48px; text-align: center; padding: 40px; }
+    .cta p { color: var(--gray); margin-bottom: 24px; font-size: 16px; }
+    .cta-buttons { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 30px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary { background: var(--sage); color: #fff; }
+    .btn-primary:hover { background: #5a6b4e; }
+    .btn-outline { border: 1.5px solid var(--ink); color: var(--ink); }
+    .btn-outline:hover { background: var(--ink); color: #fff; }
+
+    footer {
+      background: var(--ink);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 24px 40px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    footer a { color: rgba(255,255,255,0.65); text-decoration: none; }
+
+    @media (max-width: 640px) {
+      .hero, .content { padding-left: 20px; padding-right: 20px; }
+      header { padding: 14px 20px; }
+      header nav { display: none; }
+      .features-grid { grid-template-columns: 1fr; }
+      .delivery-strip { flex-direction: column; gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="https://www.maximahouse.pl/" class="logo">Maxima House</a>
+  <nav>
+    <a href="https://www.maximahouse.pl/">Strona główna</a>
+    <a href="https://www.maximahouse.pl/product-category/polkotapczany-pl/polkotapczany-z-sofa-naroznikiem-pl/">Półkotapczany z sofą</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="tag-row">
+    <div class="tag">Poradnik zakupowy</div>
+    <div class="tag-line"></div>
+  </div>
+  <h1>Czy warto kupić <em>półkotapczan z sofą?</em><br>Odpowiedź, której szukałeś</h1>
+  <div class="answer-box">
+    <div class="answer-label">Krótka odpowiedź</div>
+    <div class="answer-text">Tak, warto — jeśli wiesz, czego szukasz.<br>Długa odpowiedź zaczyna się poniżej.</div>
+  </div>
+</section>
+
+<div class="content">
+
+  <div class="section">
+    <h2>Dla kogo półkotapczan z sofą jest strzałem w dziesiątkę</h2>
+    <div class="target-list">
+      <div class="target-item">
+        <div class="target-icon">🏠</div>
+        <div>
+          <h3>Single w kawalerkach i małych mieszkaniach</h3>
+          <p>W Polsce tysiące ludzi mieszka w 25–35-metrowych mieszkaniach, gdzie sypialnia i salon to jedno pomieszczenie. <strong>Półkotapczan z sofą</strong> w wersji pionowej rozwiązuje ten problem: w dzień wygodny salon, w nocy pełnowymiarowe łóżko.</p>
+        </div>
+      </div>
+      <div class="target-item">
+        <div class="target-icon">👫</div>
+        <div>
+          <h3>Pary, które chcą oszczędzić przestrzeń</h3>
+          <p>Model 160x200 z sofą to pełnowymiarowe, podwójne łóżko, które w ciągu dnia po prostu znika ze wzroku. Idealne do wolnych pokoi pełniących funkcję gabinetu i sypialni dla gości jednocześnie.</p>
+        </div>
+      </div>
+      <div class="target-item">
+        <div class="target-icon">✨</div>
+        <div>
+          <h3>Osoby, które cenią estetykę</h3>
+          <p>Nowoczesne <strong>półkotapczany z sofą narożnikiem</strong> wyglądają jak designerskie kanapy. Nikt nie zgadnie, że to jednocześnie łóżko — szczególnie w modelach z tapicerką boucle lub velvet, które są dziś bardzo modne w polskich wnętrzach.</p>
+        </div>
+      </div>
+      <div class="target-item">
+        <div class="target-icon">🔑</div>
+        <div>
+          <h3>Właściciele mieszkań pod wynajem</h3>
+          <p>Krótkoterminowy wynajem w polskich miastach kwitnie. <strong>Półkotapczan z sofą</strong> w kawalerce to konkretny argument marketingowy — "sypialnia i salon w jednym" brzmi lepiej niż "mały pokój z rozkładaną sofą".</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Dla kogo to rozwiązanie może nie być idealne</h2>
+    <p>Szczerość przede wszystkim. <strong>Półkotapczan z sofą</strong> ma sens wtedy, gdy naprawdę chcesz go używać jako łóżka regularnie.</p>
+    <div class="caution-box">
+      <p>Jeśli planujesz rozkładać go tylko okazjonalnie, gdy przyjeżdżają goście — rozważ zwykłą sofę rozkładaną. Jest tańsza i nie wymaga codziennego składania.</p>
+      <p>Jeśli masz problem z kręgosłupem i zależy Ci na specjalistycznym materacu ortopedycznym — upewnij się, że wybrany model pozwala na wymianę materaca.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Co wchodzi w skład dobrego półkotapczanu z sofą?</h2>
+    <p>Na polskim rynku znajdziesz oferty w bardzo różnych cenach. Zanim porównasz, sprawdź, co konkretnie dostajesz:</p>
+    <div class="features-grid">
+      <div class="feature">
+        <div class="feature-name">Mechanizm gazowy</div>
+        <p>Standard w dobrych modelach — gwarantuje płynne otwieranie i żywotność przez lata, dosłownie jedną ręką.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Materac HR lub hybrydowy</div>
+        <p>Minimum 15 cm grubości. Nie idź na kompromisy — to ta część, na której śpisz każdą noc.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Narożnik z wyborem strony</div>
+        <p>Możliwość ustawienia lewostronnie lub prawostronnie — kluczowe przy konkretnym układzie mebli w pokoju.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Pojemnik na pościel</div>
+        <p>Ukryty schowek, bez którego kawalerka zamienia się w magazyn. Must-have, nie luksus.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Zdejmowane pokrowce</div>
+        <p>Wygoda, której nie doceniasz przed zakupem, a kochasz po — szczególnie przy dzieciach i zwierzętach.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Oświetlenie LED</div>
+        <p>W wielu modelach zintegrowane z regałami lub ramą — daje niesamowity efekt wizualny w wieczornym pokoju.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Regały i szafa w zestawie</div>
+        <p>Niektóre zestawy to kompletny system meblowy — nie tylko łóżko, ale cała ściana z miejscem do przechowywania.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-name">Blokada bezpieczeństwa</div>
+        <p>Detal, który oszczędza nerwów przy domowych zwierzętach i małych dzieciach lubiących eksplorować.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>A co z dostawą i montażem w Polsce?</h2>
+    <div class="delivery-strip">
+      <div class="delivery-icon">🚚</div>
+      <div class="delivery-text">
+        <h3>Darmowa dostawa na terenie całej Polski</h3>
+        <p>Liczące się polskie sklepy oferują bezpłatną dostawę meblową — przy gabarytach półkotapczanu z sofą i narożnikiem to istotna pozycja w całkowitym koszcie zakupu. Montaż zazwyczaj zajmuje 1–2 godziny dla dwóch osób.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="final">
+    <h2>Końcowa odpowiedź</h2>
+    <p>Półkotapczan z sofą warto kupić, jeśli chcesz mieć wygodne, pełnowymiarowe łóżko, które w ciągu dnia nie zajmuje miejsca. To inwestycja w komfort i w przestrzeń — dwie rzeczy, których w polskich mieszkaniach zawsze brakuje.</p>
+    <p>Nie oszczędzaj na mechanizmie i materacu. Tapicerka to kwestia gustu. Mechanizm i materac to kwestia zdrowia i codziennej wygody przez najbliższe lata.</p>
+  </div>
+
+  <div class="cta">
+    <p>Sprawdź aktualną ofertę <strong>półkotapczanów z sofą i narożnikiem</strong> z dostawą bezpłatną na terenie całej Polski.</p>
+    <div class="cta-buttons">
+      <a href="https://www.maximahouse.pl/product-category/polkotapczany-pl/polkotapczany-z-sofa-naroznikiem-pl/" class="btn btn-primary">Zobacz ofertę półkotapczanów</a>
+      <a href="https://www.maximahouse.pl/" class="btn btn-outline">Strona główna Maxima House</a>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Artykuł informacyjny | <a href="https://www.maximahouse.pl/">MaximaHouse.pl</a> — półkotapczany z sofą, polska produkcja, darmowa dostawa
+</footer>
+
+</body>
+</html>
